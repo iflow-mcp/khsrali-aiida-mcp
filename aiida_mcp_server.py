@@ -504,7 +504,11 @@ class AiidaMCPServer:
                 ),
             )
 
-if __name__ == "__main__":
+def main():
+    """Main entry point for uvx"""
     import asyncio
     server = AiidaMCPServer()
     asyncio.run(server.run())
+
+if __name__ == "__main__":
+    main()
